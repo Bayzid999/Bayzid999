@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Bayzid
 
-<!--
-**Bayzid999/Bayzid999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Web Developer
 
-Here are some ideas to get you started:
+I'm passionate about learning software development and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently Learning
+
+Programming Fundamentals
+
+Data Structures & Algorithms
+
+Git & GitHub
+
+Web Development
+
+Technologies & Tools
+
+HTML, CSS, JavaScript
+
+React.js
+
+Node.js, Express.js
+
+MySQL, MongoDB
+
+Git & GitHub
+
+VS Code
